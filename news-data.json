@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T09:28:21.691Z",
+  "lastUpdated": "2026-12-17T15:58:47.779Z",
   "freshnessPolicy": "آخر 4 شهور فقط",
   "sourcesStatus": [
     {
@@ -11,7 +11,7 @@
     {
       "sourceId": "alyaum_rss",
       "ok": true,
-      "itemCount": 3,
+      "itemCount": 2,
       "error": null
     }
   ],
@@ -19,26 +19,18 @@
   "droppedForFreshness": 50,
   "items": [
     {
-      "title": "الضمان الاجتماعي يعلن موعد ​​​الاستحقاق وصرف الـ500 ﷼ الإضافية",
-      "link": "https://www.alyaum.com/articles/6694542/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%86%D9%88%D8%B9%D8%A7%D8%AA/%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D9%82-%D9%88%D8%B5%D8%B1%D9%81-%D8%A7%D9%84500-%D8%A7%D9%84%D8%A5%D8%B6%D8%A7%D9%81%D9%8A%D8%A9",
-      "pubDate": "Wed, 16 Dec 2026 19:30:00 +0300",
-      "contentSnippet": "أعلن برنامج <a href=\"https://www.alyaum.com/articles/6692099/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A7%D9%84%D8%B6%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A-%D9%85%D8%A7-%D9%87%D9%8A-%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A",
+      "title": "عاجل - «إعادة تدوير 50% من المياه».. ضوابط جديدة لمغاسل المركبات والمنشآت كثيفة الاستهلاك",
+      "link": "https://www.alyaum.com/articles/6694648/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%AF%D9%88%D9%8A%D8%B1-50-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%85%D8%BA%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%83%D8%AB%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83",
+      "pubDate": "Thu, 17 Dec 2026 16:44:00 +0300",
+      "contentSnippet": "طرحت <a href=\"https://www.alyaum.com/articles/6694618/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/5-%D9%81%D8%B1%D9%82-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D9%85%D9%8A%D8%A7%D9%87%D8%AB%D9%88%D9%86-2026-%D9%8836-%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A7-%D9%8A%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%88%D9%86-%D8%B9%D9%84%D9%89-10-%D9%85%D9%84",
       "source": "صحيفة اليوم",
       "sourceId": "alyaum_rss"
     },
     {
-      "title": "هجوم بمسيّرات يستهدف ناقلتَي نفط قبالة العراق",
-      "link": "https://www.alyaum.com/articles/6694537/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
-      "pubDate": "Wed, 16 Dec 2026 19:05:00 +0300",
-      "contentSnippet": "أعلنت السلطات العراقية أن <a href=\"https://www.alyaum.com/articles/6691054/%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9/%D8%BA%D8%B1%D9%82-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D8%AA%D8%AD%D9%85%D9%84-%D9%85%D9%84%D9%8A%D9%88%D9%86%D9%8A-%D8%A8%D8%B1%D9%85%D9%8A%D9%84-%D9%86%D9%81%D8%B7-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D8%B1%D8%B6%D9%87%D8%A7-%D9%84%D8%A7%D9%86%D9",
-      "source": "صحيفة اليوم",
-      "sourceId": "alyaum_rss"
-    },
-    {
-      "title": "معرض جامعي يربط 200 طالب بمتطلبات سوق العمل الهندسي",
-      "link": "https://www.alyaum.com/articles/6694514/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%85%D8%B9%D8%B1%D8%B6-%D8%AC%D8%A7%D9%85%D8%B9%D9%8A-%D9%8A%D8%B1%D8%A8%D8%B7-200-%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A",
-      "pubDate": "Wed, 16 Dec 2026 16:19:00 +0300",
-      "contentSnippet": "سجل معرض «أبعاد عمرانية» في نسخته الثانية التحاق 10 طلاب ب<a href=\"https://www.alyaum.com/articles/6694139/%D8%A7%D9%84%D8%AB%D9%82%D8%A7%D9%81%D8%A9-%D9%88%D8%A7%D9%84%D9%81%D9%86/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/4-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%",
+      "title": "\"الالتزام البيئي\" يطلق أول مهنة معتمدة ويؤهل 104 متخصصين لسوق العمل",
+      "link": "https://www.alyaum.com/articles/6694601/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A-%D9%8A%D8%B7%D9%84%D9%82-%D8%A3%D9%88%D9%84-%D9%85%D9%87%D9%86%D8%A9-%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9-%D9%88%D9%8A%D8%A4%D9%87%D9%84-104-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D9%86-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
+      "pubDate": "Thu, 17 Dec 2026 11:49:00 +0300",
+      "contentSnippet": "اجتاز 104 مختصين متطلبات الاعتماد المهني لمزاولة الأعمال البيئية في المملكة، من أصل 110 متقدمين في الدفعة الأولى، ضمن أول مهنة بيئية معتمدة أطلقها المركز الوطني للرقابة على <a href=\"https://www.alyaum.com/articles/6694062/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%B1%D8%A8%D8%B7-%D8%AA%D9%82%D9%86%D9%8A-%D9%85%D8%B9-11-%",
       "source": "صحيفة اليوم",
       "sourceId": "alyaum_rss"
     }
