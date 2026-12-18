@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T23:45:24.281Z",
+  "lastUpdated": "2026-12-18T03:47:44.185Z",
   "freshnessPolicy": "آخر 4 شهور فقط",
   "sourcesStatus": [
     {
@@ -11,7 +11,7 @@
     {
       "sourceId": "alyaum_rss",
       "ok": true,
-      "itemCount": 2,
+      "itemCount": 1,
       "error": null
     }
   ],
@@ -23,14 +23,6 @@
       "link": "https://www.alyaum.com/articles/6694648/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%AF%D9%88%D9%8A%D8%B1-50-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%85%D8%BA%D8%A7%D8%B3%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%83%D8%AB%D9%8A%D9%81%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83",
       "pubDate": "Thu, 17 Dec 2026 16:44:00 +0300",
       "contentSnippet": "طرحت <a href=\"https://www.alyaum.com/articles/6694618/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/5-%D9%81%D8%B1%D9%82-%D8%AA%D9%81%D9%88%D8%B2-%D8%A8%D9%85%D9%8A%D8%A7%D9%87%D8%AB%D9%88%D9%86-2026-%D9%8836-%D9%85%D8%A8%D8%AA%D9%83%D8%B1%D8%A7-%D9%8A%D8%AA%D9%86%D8%A7%D9%81%D8%B3%D9%88%D9%86-%D8%B9%D9%84%D9%89-10-%D9%85%D9%84",
-      "source": "صحيفة اليوم",
-      "sourceId": "alyaum_rss"
-    },
-    {
-      "title": "\"الالتزام البيئي\" يطلق أول مهنة معتمدة ويؤهل 104 متخصصين لسوق العمل",
-      "link": "https://www.alyaum.com/articles/6694601/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A7%D9%84%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85-%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D9%8A-%D9%8A%D8%B7%D9%84%D9%82-%D8%A3%D9%88%D9%84-%D9%85%D9%87%D9%86%D8%A9-%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A9-%D9%88%D9%8A%D8%A4%D9%87%D9%84-104-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D9%86-%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
-      "pubDate": "Thu, 17 Dec 2026 11:49:00 +0300",
-      "contentSnippet": "اجتاز 104 مختصين متطلبات الاعتماد المهني لمزاولة الأعمال البيئية في المملكة، من أصل 110 متقدمين في الدفعة الأولى، ضمن أول مهنة بيئية معتمدة أطلقها المركز الوطني للرقابة على <a href=\"https://www.alyaum.com/articles/6694062/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%B1%D8%A8%D8%B7-%D8%AA%D9%82%D9%86%D9%8A-%D9%85%D8%B9-11-%",
       "source": "صحيفة اليوم",
       "sourceId": "alyaum_rss"
     }
