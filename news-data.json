@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T00:37:41.341Z",
+  "lastUpdated": "2026-12-24T06:59:42.210Z",
   "freshnessPolicy": "آخر 4 شهور فقط",
   "sourcesStatus": [
     {
@@ -11,7 +11,7 @@
     {
       "sourceId": "alyaum_rss",
       "ok": true,
-      "itemCount": 1,
+      "itemCount": 2,
       "error": null
     }
   ],
@@ -19,10 +19,18 @@
   "droppedForFreshness": 50,
   "items": [
     {
-      "title": "اعرف مواعيد صرف معاشات التقاعد المدني والعسكري والتأمينات الاجتماعية في 2027",
-      "link": "https://www.alyaum.com/articles/6695140/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A7%D8%B9%D8%B1%D9%81-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%B5%D8%B1%D9%81-%D9%85%D8%B9%D8%A7%D8%B4%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-2027",
-      "pubDate": "Tue, 22 Dec 2026 21:00:00 +0300",
-      "contentSnippet": "<div style=\"text-align: justify;\">أعلنت <a href=\"https://www.alyaum.com/articles/6687984/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B5%D9%81%D8%AD%D8%A9-%D9%84%D9%84%D8%",
+      "title": "\"الداخلية الكويتية\": إحباط مخطط إرهابي لاستهداف إحدى المنشآت الحيوية",
+      "link": "https://www.alyaum.com/articles/6695228/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B9%D8%B1%D8%A8/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA%D9%8A%D8%A9-%D8%A5%D8%AD%D8%A8%D8%A7%D8%B7-%D9%85%D8%AE%D8%B7%D8%B7-%D8%A5%D8%B1%D9%87%D8%A7%D8%A8%D9%8A-%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A5%D8%AD%D8%AF%D9%89-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%8A%D8%A9",
+      "pubDate": "Wed, 23 Dec 2026 18:50:00 +0300",
+      "contentSnippet": "أعلنت دولة <a href=\"https://www.alyaum.com/articles/6695124/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A8%D8%A3%D8%B4%D8%AF-%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%AA%D8%AF%D9%8A%D9%86-%D8%AA%D9%83%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D",
+      "source": "صحيفة اليوم",
+      "sourceId": "alyaum_rss"
+    },
+    {
+      "title": "«مساند» تدرب العمالة المساندة منزلياً.. مدربات معتمدات وجدول مرن",
+      "link": "https://www.alyaum.com/articles/6695224/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%85%D8%B3%D8%A7%D9%86%D8%AF-%D8%AA%D8%AF%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D9%86%D8%AF%D8%A9-%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A7-%D9%85%D8%AF%D8%B1%D8%A8%D8%A7%D8%AA-%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D8%A7%D8%AA-%D9%88%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%B1%D9%86",
+      "pubDate": "Wed, 23 Dec 2026 18:00:00 +0300",
+      "contentSnippet": "مكّنت <a href=\"https://www.alyaum.com/articles/6657069/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D8%B9-%D8%B9%D9%84%D9%89-%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%86",
       "source": "صحيفة اليوم",
       "sourceId": "alyaum_rss"
     }
