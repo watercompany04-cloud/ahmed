@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T11:30:56.188Z",
+  "lastUpdated": "2026-12-30T18:59:02.832Z",
   "freshnessPolicy": "آخر 4 شهور فقط",
   "sourcesStatus": [
     {
@@ -11,7 +11,7 @@
     {
       "sourceId": "alyaum_rss",
       "ok": true,
-      "itemCount": 2,
+      "itemCount": 1,
       "error": null
     }
   ],
@@ -19,18 +19,10 @@
   "droppedForFreshness": 50,
   "items": [
     {
-      "title": "في 15 خطوة.. إصدار تصاريح العمل بالحرمين إلكترونيًا",
-      "link": "https://www.alyaum.com/articles/6695800/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D9%81%D9%8A-15-%D8%AE%D8%B7%D9%88%D8%A9-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1-%D8%AA%D8%B5%D8%A7%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A8%D8%A7%D9%84%D8%AD%D8%B1%D9%85%D9%8A%D9%86-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7",
-      "pubDate": "Tue, 29 Dec 2026 17:15:00 +0300",
-      "contentSnippet": "أطلقت الهيئة العامة للعناية بشؤون المسجد الحرام والمسجد النبوي <a href=\"https://www.alyaum.com/articles/6695532/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/10-%D8%A3%D8%A6%D9%85%D8%A9-%D9%8A%D8%AA%D9%88%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%B5%D9%84%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D9%85%D8%B3-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%",
-      "source": "صحيفة اليوم",
-      "sourceId": "alyaum_rss"
-    },
-    {
-      "title": "عاجل .. من الفواتير إلى الرواتب.. ماذا يتغير في المملكة مطلع 2027؟",
-      "link": "https://www.alyaum.com/articles/6695773/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%B9%D8%A7%D8%AC%D9%84-%D9%85%D9%86-%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%AA%D9%8A%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D9%88%D8%A7%D8%AA%D8%A8-%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%AA%D8%BA%D9%8A%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D9%85%D8%B7%D9%84%D8%B9-2027",
-      "pubDate": "Tue, 29 Dec 2026 13:26:00 +0300",
-      "contentSnippet": "تستقبل المملكة عام 2027 بحزمة من القرارات والتحولات التنظيمية والخدمية، تشمل تعرفتي الكهرباء والمياه، والدعم الشهري للمواطنين، والضرائب والتوطين و<a href=\"https://www.alyaum.com/articles/6695762/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9",
+      "title": "حجز مستحقات المقاولين المخلين بالتوطين في عقود الصناعات العسكرية",
+      "link": "https://www.alyaum.com/articles/6695904/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%AD%D8%AC%D8%B2-%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D9%81%D9%8A-%D8%B9%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9",
+      "pubDate": "Wed, 30 Dec 2026 17:00:00 +0300",
+      "contentSnippet": "<div style=\"text-align: justify;\">طرحت الهيئة العامة <a href=\"https://www.alyaum.com/articles/6694145/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85/%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D9%8A%D8%A8%D8%AD%D8%AB-%D9%86%D9%82%D9%84-%D9%88%D8%AA%D9%88%D8%B7%D9%8A%D9%86-%D8%A7%",
       "source": "صحيفة اليوم",
       "sourceId": "alyaum_rss"
     }
